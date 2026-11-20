@@ -43,4 +43,4 @@ Each constellation is a language, and its stars are the tools I use with it. Dra
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/luciano-herrera-b71212416/) · [bu3luciano@gmail.com](mailto:bu3luciano@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/luciano-herrera-dev/) · [bu3luciano@gmail.com](mailto:bu3luciano@gmail.com)
