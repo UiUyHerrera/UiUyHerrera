@@ -4,9 +4,6 @@
 
 ### Projects
 
-**[FigmaToRoblox](https://github.com/UiUyHerrera/FigmaToRoblox)** · JavaScript, Node.js, Luau\
-A bridge between Figma and Roblox Studio. Design a screen in Figma, copy a six-letter code, and it shows up in Studio as native Roblox UI, with buttons, panels, tabs and animations.
-
 **[Reservini](https://github.com/UiUyHerrera/reservini)** · Python, Flask, SQLAlchemy, PostgreSQL\
 Online booking for small businesses. Owners set up their services and opening hours and share a link, and clients book on their own. It never gives the same slot away twice, sends confirmation and reminder emails, and its tests run on GitHub Actions.
 
